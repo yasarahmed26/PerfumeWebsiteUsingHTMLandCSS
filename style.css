@@ -1,0 +1,100 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+nav{
+    background-color: black;
+    color: white;
+    padding: 15px;
+}
+li,h1,ul{
+    display: inline;
+}
+ul{
+    padding-left: 70%;
+}
+li{
+    color: gainsboro;
+    cursor: pointer;
+}
+li:hover{
+    color: white;
+}
+
+input{
+    width: 60%;
+    padding: 15px;
+}
+
+.searchbar{
+    padding: 50px;
+    text-align: center;
+}
+.box1{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    width: 220px;
+
+}
+
+.box2{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    width: 220px;
+
+}
+
+.box3{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    width: 220px;
+
+}
+.products{
+    text-align: center;
+
+}
+
+.box1:hover{
+    background-color: black;
+    color: white;
+}
+
+.box2:hover{
+    background-color: black;
+    color: white;
+}
+
+.box3:hover{
+    background-color: black;
+    color: white;
+}
+
+.about{
+    text-align: center;
+    margin-top: 20px;
+    padding: 20px;
+}
+
+.contact{
+    background-color: black;
+    text-align: center;
+    margin: 1%;
+}
+.para{
+    padding-top: 10px;
+}
+.paragraph{
+    color: gray;
+    padding-top: 30px;
+    font-size: 12px;
+}
+
+
+
